@@ -6,8 +6,10 @@ Setting up a world project to use WorldInfo style bundles.
 
 
 Install Git (required for package dependencies)
+
 ## Step 1- Add Help Club Common Package Dependency (current as of version 0.7.7)
-See instructions in the Help Club Common repository.
+
+Refer to the [README.md in the Help Club Common repository](https://github.com/Very-Real-Help-LLC/com.veryrealhelp.helpclubcommon).
 
 Run HCC update to check for updates
 
